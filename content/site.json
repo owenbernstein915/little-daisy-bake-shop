@@ -18,7 +18,7 @@
   "hero": {
     "eyebrow": "622 Valley Rd · Upper Montclair, NJ",
     "title": "Fresh from the",
-    "title_emphasis": "oven.",
+    "title_emphasis": "oven",
     "description": "Little Daisy hand-makes cakes, cookies, scones, and crumb cake from scratch, five days a week — in a kitchen that's never let a peanut or tree nut through the door.",
     "primary_button": "Order a Cake",
     "secondary_button": "Browse the Counter",
@@ -52,7 +52,7 @@
   ],
   "counter": {
     "eyebrow": "The Counter",
-    "title": "Something new every time you walk in.",
+    "title": "Something new every time you walk in",
     "description": "Small batches, baked fresh each morning — here's a taste of what tends to disappear first.",
     "items": [
       {
@@ -194,7 +194,7 @@
   },
   "kitchen": {
     "eyebrow": "The Kitchen",
-    "title": "A kitchen that's never touched a peanut or tree nut.",
+    "title": "A kitchen that's never touched a peanut or tree nut",
     "description": "Every cake, cookie, and cupcake is baked on-site — no peanuts, no tree nuts, no substitutions. If allergies are part of the celebration, give us a call and we'll walk you through exactly what's in everything we make.",
     "call_button": "Call (973) 707-2157",
     "owner_button": "Meet the owner",
@@ -215,7 +215,7 @@
   },
   "cakes": {
     "eyebrow": "Custom Cakes",
-    "title": "From Basic Betty to Unicorn.",
+    "title": "From Basic Betty to Unicorn",
     "description": "Cakes filled and frosted “just for you.”",
     "items": [
       {
@@ -280,7 +280,7 @@
   },
   "reviews": {
     "eyebrow": "Google Reviews",
-    "title": "A little love from the neighborhood.",
+    "title": "A little love from the neighborhood",
     "description": "Five-star notes from people who trusted Little Daisy with the sweetest part of their celebrations.",
     "link_label": "READ MORE ON GOOGLE ↗",
     "items": [
@@ -303,7 +303,7 @@
   },
   "gallery": {
     "eyebrow": "Little Daisy Gallery",
-    "title": "A peek inside the bake shop.",
+    "title": "A peek inside the bake shop",
     "description": "Celebrations, counter favorites, and a little behind-the-scenes sweetness.",
     "images": [
       {
@@ -394,7 +394,7 @@
   },
   "visit": {
     "eyebrow": "Visit",
-    "title": "Stop by Uptown.",
+    "title": "Stop by Uptown",
     "address_line_1": "622 Valley Rd",
     "address_line_2": "Upper Montclair, NJ 07043",
     "hours": [
