@@ -1,1 +1,9 @@
 /site.html  /  301
+
+# Legacy BentoBox URLs (Netlify matches optional trailing slashes).
+/contact  /#visit  301
+/menu/online-ordering-menus  /#case  301
+/team-member/jennifer-snyder  /#story  301
+/order-online  https://thelittledaisybakeshop.getbento.com/catering-store-v2/little-daisy-bake-shop/menu/order-settings  301
+/catering-store-v2/little-daisy-bake-shop/menu  https://thelittledaisybakeshop.getbento.com/catering-store-v2/little-daisy-bake-shop/menu/order-settings  301
+/catering-store-v2/little-daisy-bake-shop/menu/order-settings  https://thelittledaisybakeshop.getbento.com/catering-store-v2/little-daisy-bake-shop/menu/order-settings  301
